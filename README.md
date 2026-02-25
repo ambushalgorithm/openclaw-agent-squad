@@ -1,3 +1,9 @@
+# ⚠️🚧 UNDER CONSTRUCTION 🚧⚠️
+
+This repository is actively being worked on and is not meant for use until features are completed. Use at your own risk!
+
+---
+
 # Agent Squad Pattern
 
 A reusable template for building multi-agent teams with OpenClaw.
